@@ -238,6 +238,10 @@ call (never cached): `McpTools.list_tables()`.
 ### Documentation (user request)
 - [x] `docs/INTERVIEW_GUIDE.ipynb` — pitch, diagrams, design decisions + trade-offs,
       safety layers, real results, lessons from bugs, limits, interview Q&A, glossary
+- [x] `docs/INTERVIEW_GUIDE.ipynb` section 10 (user request, 2026-12-02) - production on AWS end to end:
+      FastAPI on ECS, LangGraph on Bedrock AgentCore, Claude on Bedrock, MCP over HTTP, Snowflake,
+      evaluation layer, CloudWatch monitoring, CI/CD, 25 follow-up Q&As. A design write-up, not built;
+      its numbers are targets. Glossary is now section 11
 - [x] `docs/CODE_WALKTHROUGH.ipynb` — the code in reading order with runnable cells
       (no Groq calls; outputs saved from a real run), ending with one question traced
       through every function
